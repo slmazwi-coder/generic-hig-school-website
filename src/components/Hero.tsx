@@ -4,40 +4,20 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const slides = [
   {
-    url: "/Hero/Hero%201.jpg",
-    caption: "Excellence in Education Since 1990"
+    url: "https://images.unsplash.com/photo-1523050853051-be991f85a6ad?q=80&w=2000&auto=format&fit=crop",
+    caption: "Excellence in Education"
   },
   {
-    url: "/Hero/Achievers%205.jpg",
-    caption: "Celebrating Our Triumphs"
-  },
-  {
-    url: "/Hero/Chris%20Hani%20District%20Top%20Achievers.jpg",
-    caption: "District Top Achievers"
-  },
-  {
-    url: "/Hero/Matric%20prayer.jpg",
-    caption: "A Tradition of Success"
-  },
-  {
-    url: "/Hero/Spelling%20bee%20achievers.jpg",
-    caption: "Nurturing Future Leaders"
-  },
-  {
-    url: "/Hero/Top%20achievrs%202.jpg",
-    caption: "Dedicated to Excellence"
-  },
-  {
-    url: "/Hero/achievers%203.jpg",
+    url: "https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=2000&auto=format&fit=crop",
     caption: "Empowering Students"
   },
   {
-    url: "/Hero/achievers%204.jpg",
-    caption: "Building Brighter Futures"
+    url: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2000&auto=format&fit=crop",
+    caption: "Nurturing Future Leaders"
   },
   {
-    url: "/Hero/prayer%202.jpg",
-    caption: "Guided by Faith and Knowledge"
+    url: "https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=2000&auto=format&fit=crop",
+    caption: "Building Brighter Futures"
   },
 ];
 
@@ -87,9 +67,9 @@ export const Hero = () => {
         <motion.h1 
           initial={{ y: 20, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          className="text-5xl md:text-7xl font-bold mb-4"
+          className="text-5xl md:text-7xl font-bold mb-4 uppercase"
         >
-          NYANGA HIGH SCHOOL
+          [SCHOOL NAME]
         </motion.h1>
         <motion.p 
           initial={{ y: 20, opacity: 0 }}
@@ -97,7 +77,7 @@ export const Hero = () => {
           transition={{ delay: 0.2 }}
           className="text-xl md:text-2xl font-light italic"
         >
-          "Hitch Your Wagon To The Stars"
+          "[SCHOOL MOTTO]"
         </motion.p>
         <motion.div 
           initial={{ y: 20, opacity: 0 }}
