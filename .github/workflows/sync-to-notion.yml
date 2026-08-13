@@ -1,0 +1,25 @@
+name: Sync school website to Notion
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  sync-to-notion:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync to Notion
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ vars.NOTION_DATABASE_ID || '32700777-bebd-80d3-9fbd-d7516a265e10' }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/sync-to-notion.mjs
